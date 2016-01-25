@@ -11,14 +11,14 @@ The library lua has many internal functions that aren't meant to be used outside
 * BuildingHelper:UpgradeBuilding(building, newName)
 * BuildingHelper:GetConstructionSize(unit)
 * BuildingHelper:GetBlockPathingSize(unit)
-* BuildingHelper:GetCellGridTypes(x, y)
-* BuildingHelper:CellHasGridType(x, y, grid_type)
 * BuildingHelper:SnapToGrid(size, location)
 * BuildingHelper:AreaMeetsCriteria(size, location, grid_type, option)
 * BuildingHelper:MeetsHeightCondition(location)
+* BuildingHelper:GetCellGridTypes(x, y)
+* BuildingHelper:CellHasGridType(x, y, grid_type)
+* DrawGridSquare(x, y, color)
 * IsBuilder(unit)
 * IsCustomBuilding(unit)
-* DrawGridSquare(x, y, color)
 
 #### Use with caution
 * BuildingHelper:RemoveBuilding(building, bForcedKill)
