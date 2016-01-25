@@ -47,7 +47,7 @@ Key  | Value | Description
 `ConstructionSize` | Number | . It can be 0
 `BlockPathingSize` | Number | . It can be 0
 
-#### Extra
+#### Visuals
 
 Key  | Value | Description
 ------------- | ------------- | ---------
@@ -58,6 +58,12 @@ Key  | Value | Description
 `ModelOffset` | Number | Positions the building at a height offset from the ground.
 `PedestalModel` | .vmdl String | Puts a model prop at the buildings feet.
 `PedestalModelScale` | Number | Defines the model scale of the pedestal
+
+
+#### Grid Options
+
+Key  | Value | Description
+------------- | ------------- | ---------
 `Requires` | Spaced String | Adds an specific restriction when placing this building. <br>Default by omission is `Buildable`, but this can be skipped if necessary.<br>Example: `"GoldMine"` or `"Buildable Blight"`
 `Prevents` | Spaced String | Disallows building on grid defined by any of the passed types.
 `RestrictGoldMineDistance` | Number | Used to prevent a building from being placed too close to another.<br>Hardcoded to only check gold_mine for now.
