@@ -52,6 +52,8 @@ Key  | Value | Description
 Key  | Value | Description
 ------------- | ------------- | ---------
 `DisableTurning` | 1 or 0 | Whether the building should hide its turning-rotation or not
+`DestructionEffect` | .vpcf String | The particle effect to play when the building is destroyed
+`FireEffect` | .vpcf String | The particle effect to play when the building is below the FIRE_EFFECT_FACTOR (0.5 default)
 `ModelRotation` | Angle Number | Rotates the building by a certain amount for particle ghost and placement.
 `ModelOffset` | Number | Positions the building at a height offset from the ground.
 `PedestalModel` | .vmdl String | Puts a model prop at the buildings feet.
