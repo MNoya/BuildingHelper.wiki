@@ -44,8 +44,8 @@ Custom unit definition for each `"UnitName"` is used to stablish the rest of the
 
 Key  | Value | Description
 ------------- | ------------- | ---------
-`ConstructionSize` | Number | . It can be 0
-`BlockPathingSize` | Number | . It can be 0
+`ConstructionSize` | Number | Blocks construction of other buildings in this area. Requires a valid square of this same size.
+`BlockPathingSize` | Number | Blocks pathing with obstruction entities, for mazing. It can be 0
 
 #### Visuals
 
