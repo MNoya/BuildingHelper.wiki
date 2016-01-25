@@ -6,7 +6,7 @@
 2. Download the [latest release](https://github.com/MNoya/BuildingHelper/releases)
 3. Panorama
     * Copy the panorama folder into **`content/dota_addons/YOURADDON/`**
-       - Be wary the [custom_net_tables.txt](https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt) file might need manual merging!
+       - Be wary the [custom_net_tables.txt](https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt) file might need manual merging if you already have nettables in your addon!
     * Add the following line to your **`panorama/layout/custom_ui_manifest.xml`**
     ```xml
     <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/building_helper.xml" />
