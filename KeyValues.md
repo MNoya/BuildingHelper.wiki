@@ -26,9 +26,9 @@ Key  | Value | Description
 
 Adding any of this keyvalues to the ability will change the way that the building is constructed. The default behavior for building placement is "Place and Forget", the building will construct by itself over its BuildTime.
 
-* `RequiresRepair`: Place the building and doesn't update its health nor send the OnConstructionCompleted callback until its fully healed. It queues the usage of a Building ability, more on this later
 * `BuilderInside`: Hides the builder the building during construction
 * `ConsumesBuilder`: Kills the builder after the construction is done
+* `RequiresRepair`: Place the building and doesn't update its health nor send the `OnConstructionCompleted` callback until its fully healed.<br>It queues the usage of a `RepairAbility`, more on this on the Unit area.
 
 #### RunScript
 
@@ -36,7 +36,7 @@ As a third component to any ability/item for building placement, it should have 
 
 ***
 
-## Units
+## Building Units
 
 Custom unit definition for each `"UnitName"` is used to stablish the rest of the building properties.
 
@@ -84,3 +84,9 @@ Key  | Value | Description
     }
 }
 ```
+
+#### Builder Unit
+
+Key  | Value | Description
+------------- | ------------- | ---------
+`RepairAbility` | String | The name of the ability to use when placing buildings with RequiresRepair.<br>It needs to be already added and learned on the builder unit.
