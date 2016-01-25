@@ -11,7 +11,7 @@
     ```xml
     <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/building_helper.xml" />
     ```
-4. Lua
+4. Lua and Datadriven files
     * Copy the scripts folder into **`game/dota_addons/YOURADDON/`**
     * In your `addon_game_mode.lua` file, add a require statement
     ```lua
@@ -21,6 +21,7 @@
     ```lua
     PrecacheResource("particle_folder", "particles/buildinghelper", context)
     ```
+    * Combine the npc keyvalues to make sure all the required units/items/abilities are included
 5. Particle files
     - Copy the particles folder into **`content/dota_addons/YOURADDON/`**
     - Copy the materials folder into **`game/dota_addons/YOURADDON/`**
