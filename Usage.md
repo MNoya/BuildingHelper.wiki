@@ -1,6 +1,6 @@
 ## Building abilities
 
-Using the various **[KeyValues](https://github.com/MNoya/BuildingHelper/wiki/KeyValues)** and builder.lua callbacks gives you plenty of options to easily place buildings. If you think some feature is missing or could be improved, don't hesitate to [open an issue](https://github.com/MNoya/BuildingHelper/issues/new) to request it.
+Using the various **[KeyValues](https://github.com/MNoya/BuildingHelper/wiki/KeyValues)** and builder.lua callbacks gives you plenty of options to easily place buildings.<br>If you think some feature is missing or could be improved, don't hesitate to [open an issue](https://github.com/MNoya/BuildingHelper/issues/new) to request it.
 
 ## Lua API
 
@@ -11,10 +11,10 @@ The library lua has many internal functions that aren't meant to be used outside
 * BuildingHelper:UpgradeBuilding(building, newName)
 * BuildingHelper:GetConstructionSize(unit)
 * BuildingHelper:GetBlockPathingSize(unit)
-* BuildingHelper:GetCellGridTypes(x,y)
+* BuildingHelper:GetCellGridTypes(x, y)
 * BuildingHelper:CellHasGridType(x, y, grid_type)
 * BuildingHelper:SnapToGrid(size, location)
-* BuildingHelper:AreaMeetsCriteria( size, location, grid_type, option )
+* BuildingHelper:AreaMeetsCriteria(size, location, grid_type, option)
 * BuildingHelper:MeetsHeightCondition(location)
 * IsBuilder(unit)
 * IsCustomBuilding(unit)
