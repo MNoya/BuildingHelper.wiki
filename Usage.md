@@ -21,7 +21,7 @@ The library lua has many internal functions that aren't meant to be used outside
 * IsCustomBuilding(unit)
 
 #### Use with caution
-* BuildingHelper:RemoveBuilding(building, bForcedKill)
+* BuildingHelper:RemoveBuilding(building, bSkipEffects)
 * BuildingHelper:BlockGridSquares(construction_size, pathing_size, location)
 * BuildingHelper:BlockPSO(size, location)
 * BuildingHelper:AddGridType(size, location, grid_type, shape)
