@@ -26,7 +26,7 @@
     - Copy the particles folder into **`content/dota_addons/YOURADDON/`**
     - Copy the materials folder into **`game/dota_addons/YOURADDON/`**
 6. Nettables
-    - If your game folder doesn't have a custom_net_tables.txt file, just [drop this this one from the repository]((https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt)) on game scripts folder, otherwise, copy the entries manually:
+    - If your game folder doesn't have a custom_net_tables.txt file, just [copy this this one from the repository](https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt) on game scripts folder, otherwise, copy the entries manually:
 ```c
         "builders",
         "selection",
