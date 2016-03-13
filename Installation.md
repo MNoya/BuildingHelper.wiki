@@ -6,10 +6,10 @@
 2. Download the [latest release](https://github.com/MNoya/BuildingHelper/releases)
 3. Panorama
     * Copy the panorama folder into **`content/dota_addons/YOURADDON/`**
-       - Be wary the [custom_net_tables.txt](https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt) file might need manual merging if you already have nettables in your addon!
-    * Add the following line to your **`panorama/layout/custom_ui_manifest.xml`**
+    * Add the following lines to your **`panorama/layout/custom_ui_manifest.xml`**
     ```xml
     <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/building_helper.xml" />
+    <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/selection.xml" />
     ```
 4. Lua and Datadriven files
     * Copy the scripts folder into **`game/dota_addons/YOURADDON/`**
@@ -25,3 +25,11 @@
 5. Particle files
     - Copy the particles folder into **`content/dota_addons/YOURADDON/`**
     - Copy the materials folder into **`game/dota_addons/YOURADDON/`**
+6. Nettables
+    - If your game folder doesn't have a custom_net_tables.txt file, just [drop this this one from the repository]((https://github.com/MNoya/BuildingHelper/blob/master/scripts/custom_net_tables.txt)) on game scripts folder, otherwise, copy the entries manually:
+```c
+        "builders",
+        "selection",
+        "construction_size",
+        "building_settings",
+```
