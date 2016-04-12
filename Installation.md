@@ -6,11 +6,12 @@
 2. Download the [latest release](https://github.com/MNoya/BuildingHelper/releases)
 3. Panorama
     * Copy the panorama folder into **`content/dota_addons/YOURADDON/`**
-    * Add the following lines to your **`panorama/layout/custom_ui_manifest.xml`**
+    * Add the following lines to your **`panorama/layout/custom_game/custom_ui_manifest.xml`**
     ```xml
     <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/building_helper.xml" />
     <CustomUIElement type="Hud"  layoutfile="file://{resources}/layout/custom_game/selection.xml" />
     ```
+   *Note*: If you have the [latest barebones](https://github.com/bmddota/barebones) you can skip the selection.xml line
 4. Lua and Datadriven files
     * Copy the scripts folder into **`game/dota_addons/YOURADDON/`**
     * In your `addon_game_mode.lua` file, add a require statement
