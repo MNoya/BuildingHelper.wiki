@@ -14,6 +14,16 @@
    *Note*: If you have the [latest barebones](https://github.com/bmddota/barebones) you can skip the selection.xml line
 4. Lua and Datadriven files
     * Copy the scripts folder into **`game/dota_addons/YOURADDON/`**
+
+    Note on nettables 
+    - If your game folder didn't have a custom_net_tables.txt file on game scripts folder, ignore this. Otherwise, **don't replace your file** but add these lines inside the `custom_net_tables` list:
+```c
+        "builders",
+        "selection",
+        "construction_size",
+        "building_settings",
+```
+
     * In your `addon_game_mode.lua` file, add a require statement
     ```lua
     require("libraries/buildinghelper")
@@ -26,11 +36,3 @@
 5. Particle files
     - Copy the particles folder into **`content/dota_addons/YOURADDON/`**
     - Copy the materials folder into **`game/dota_addons/YOURADDON/`**
-6. Nettables
-    - If your game folder didn't have a custom_net_tables.txt file on game scripts folder, step 4 already took care of this. Otherwise, you'll need to have this entries alongside any other nettables you defined previously:
-```c
-        "builders",
-        "selection",
-        "construction_size",
-        "building_settings",
-```
