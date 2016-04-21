@@ -14,20 +14,19 @@
    *Note*: If you have the [latest barebones](https://github.com/bmddota/barebones) you can skip the selection.xml line
 4. Lua and Datadriven files
     * Copy the scripts folder into **`game/dota_addons/YOURADDON/`**
-
-    Note on nettables 
-    - If your game folder didn't have a custom_net_tables.txt file on game scripts folder, ignore this. Otherwise, **don't replace your file** but add these lines inside the `custom_net_tables` list:
-```c
-        "builders",
-        "selection",
-        "construction_size",
-        "building_settings",
-```
+      * Note on *Net Tables*: If your game folder didn't have a custom_net_tables.txt file on game scripts folder, ignore this. Otherwise, **don't replace your file** but add these lines inside the `custom_net_tables` list:
+    ```c
+    "builders",
+    "selection",
+    "construction_size",
+    "building_settings",
+    ```
 
     * In your `addon_game_mode.lua` file, add a require statement
     ```lua
     require("libraries/buildinghelper")
     ```
+
     * Also add a precache statement inside the `Precache(context)` function
     ```lua
     PrecacheResource("particle_folder", "particles/buildinghelper", context)
