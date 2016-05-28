@@ -1,7 +1,8 @@
 ## Installation
 
 
-0. **Important Note**: If you were using the [old version of the library](https://github.com/stephenfournier/Dota-2-Building-Helper), make sure to remove all BuildingHelper related scripts from gamemode and order filter.
+**Important Note**: If you were using the [old version of the library](https://github.com/stephenfournier/Dota-2-Building-Helper), make sure to remove all BuildingHelper related scripts from gamemode and order filter.
+
 1. Dependencies
   - Barebones [timers](https://github.com/bmddota/barebones/blob/source2/game/dota_addons/barebones/scripts/vscripts/libraries/timers.lua) and [notifications](https://github.com/bmddota/barebones/blob/source2/game/dota_addons/barebones/scripts/vscripts/libraries/notifications.lua) libraries.
   - Recommended for file combining: [ModKit](https://github.com/stephenfournier/Dota-2-ModKit/releases)
