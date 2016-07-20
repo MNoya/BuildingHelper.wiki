@@ -34,7 +34,6 @@
     ```lua
     PrecacheResource("particle_folder", "particles/buildinghelper", context)
     ```
-    * Combine the npc keyvalues to make sure the required **ability_building** is included
 5. Particle files
     - Copy the particles folder into **`content/dota_addons/YOURADDON/`**
     - Copy the materials folder into **`game/dota_addons/YOURADDON/`**
